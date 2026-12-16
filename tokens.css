@@ -1,0 +1,11 @@
+:root {
+    --ds-font-display: Georgia, "Times New Roman", serif;
+    --ds-font-text: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    --ds-hairline: rgb(77 53 51 / 0.1);
+    --ds-hover: rgb(77 53 51 / 0.05);
+    --ds-ink: #4d3533;
+    --ds-ink-2: rgb(77 53 51 / 0.7);
+    --ds-ink-3: rgb(77 53 51 / 0.5);
+    --ds-page: #fdfcfb;
+    --ds-teal: #73a89a;
+}
